@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#1b1b1b;background:#fbfaf8}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px 64px}
+header{background:#fff;border-bottom:1px solid #e8e4dd}
+header .row{max-width:880px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:16px}
+header a.brand{font-weight:700;text-decoration:none;color:#1b1b1b;letter-spacing:.2px}
+nav a{margin-left:16px;font-size:14px;color:#555;text-decoration:none}
+h1{font-size:30px;line-height:1.25;margin:28px 0 8px}
+h2{font-size:20px;margin:32px 0 10px}
+p.lead{font-size:17px;color:#444;margin:0 0 18px}
+.card{background:#fff;border:1px solid #e8e4dd;border-radius:12px;padding:18px;margin:18px 0;display:grid;grid-template-columns:200px 1fr;gap:18px}
+.card img{width:100%;border-radius:8px;border:1px solid #eee}
+.card h3{margin:0 0 6px;font-size:18px}
+.price{font-weight:700}
+.cta{display:inline-block;margin-top:10px;background:#1b1b1b;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-size:15px}
+ul.spec{margin:8px 0 0;padding-left:18px;font-size:15px;color:#333}
+ul.spec li{margin:3px 0}
+.faq dt{font-weight:600;margin-top:14px}
+.faq dd{margin:4px 0 0;color:#444}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.gallery img{width:100%;border:1px solid #e8e4dd;border-radius:8px;background:#fff}
+footer{margin-top:40px;font-size:13px;color:#777;border-top:1px solid #e8e4dd;padding-top:16px}
+@media(max-width:640px){.card{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}h1{font-size:25px}}
